@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="AzVipAgro.BL/AzVipAgro.BL.csproj" />
+  <Project Path="AzVipAgro.Core/AzVipAgro.Core.csproj" />
+  <Project Path="AzVipAgro.DAL/AzVipAgro.DAL.csproj" />
+  <Project Path="AzVipAgro.MVC/AzVipAgro.MVC.csproj" />
+</Solution>
